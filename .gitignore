@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+*-report.json
+.DS_Store
+node_modules/
+

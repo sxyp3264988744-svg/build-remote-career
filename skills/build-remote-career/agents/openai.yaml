@@ -1,0 +1,4 @@
+interface:
+  display_name: "Build Remote Career"
+  short_description: "Find and rank remote work across global sources"
+  default_prompt: "Use $build-remote-career to find current remote opportunities that match my background, location, schedule, and goals."

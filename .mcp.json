@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "build-remote-career": {
+      "command": "node",
+      "args": ["scripts/job-verification-mcp.mjs"]
+    }
+  }
+}

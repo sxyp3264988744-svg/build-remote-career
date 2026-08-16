@@ -1,0 +1,28 @@
+{
+  "name": "build-remote-career",
+  "version": "0.1.0+codex.20260816051936",
+  "description": "Find, verify, compare, and rank current remote opportunities using public job sources and official employer pages without requiring platform login.",
+  "author": {
+    "name": "Build Remote Career"
+  },
+  "license": "MIT",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Build Remote Career",
+    "shortDescription": "Find verified remote work across global sources.",
+    "longDescription": "Searches public job boards, remote feeds, employer career pages, and official ATS sources without platform login; checks eligibility and evidence; and returns only opportunities that pass live-verification gates.",
+    "developerName": "Build Remote Career",
+    "category": "Productivity",
+    "capabilities": [
+      "Search",
+      "Analysis",
+      "Read"
+    ],
+    "defaultPrompt": [
+      "Find 5\u201310 verified remote roles that fit my background and availability.",
+      "Help me identify realistic remote career paths from my experience.",
+      "Evaluate this remote role for fit, eligibility, and application risk."
+    ]
+  }
+}
